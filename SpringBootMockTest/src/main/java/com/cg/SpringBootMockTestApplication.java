@@ -8,6 +8,7 @@ public class SpringBootMockTestApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(SpringBootMockTestApplication.class, args);
+		System.out.println("Added");
 	}
 
 }
